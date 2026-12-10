@@ -89,4 +89,5 @@ export const PROXY_NODES: Partial<DomainNode>[] = [
   { label: "contribute", value: "eogh.719831.xyz" },
   { label: "contribute", value: "mousegithubproxy.cc.cd" },
   { label: "contribute", value: "pull.525301.xyz" },
+  { label: "contribute", value: "pull.bhop.si" },
 ];
