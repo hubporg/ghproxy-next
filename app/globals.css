@@ -188,6 +188,10 @@ html.dark .waline-container {
 
 /* Waline 评论系统通用样式 */
 .waline-container {
+  /* 主题色：覆盖 Waline v3 默认的绿色 (#27ae60)，统一为 #155DFC */
+  --waline-theme-color: #155DFC;
+  /* hover/active 用同色系稍亮一档，保持交互反馈 */
+  --waline-active-color: color-mix(in srgb, #155DFC 85%, white);
   font-size: 14px;
 }
 
