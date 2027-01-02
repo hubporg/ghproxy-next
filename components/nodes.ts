@@ -38,7 +38,6 @@ export const PROXY_NODES: Partial<DomainNode>[] = [
   { label: "search", value: "gh.idayer.com" },
   { label: "search", value: "ghp.keleyaa.com" },
   { label: "search", value: "proxy.yaoyaoling.net" },
-  { label: "search", value: "ghproxy.monkeyray.net" },
   { label: "search", value: "gh.noki.icu" },
   { label: "search", value: "g.blfrp.cn" },
   { label: "contribute", value: "gh.meali.top" },
